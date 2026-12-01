@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(135deg,#ffd6e8,#ff9ecb,#ffc2df);font-family:'Quicksand',sans-serif;color:#a52b68;overflow-x:hidden}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.heart{position:absolute;bottom:-40px;animation:float 9s linear infinite;opacity:.45;font-size:20px}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+header{text-align:center;padding:28px 16px 8px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,6vw,4.3rem);margin:0;color:#c12b7a;text-shadow:0 2px 0 #fff6}
+header p{margin:8px 0 0;font-size:1.05rem}
+.scene{height:340px;display:flex;align-items:center;justify-content:center;position:relative;transition:opacity .7s,transform .7s}
+.envelope{width:min(340px,82vw);height:220px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 16px #bd347633)}
+.env-back{position:absolute;inset:0;background:#ffb6d8;border-radius:12px}
+.flap{position:absolute;left:0;right:0;top:0;height:0;border-left:170px solid transparent;border-right:170px solid transparent;border-top:130px solid #f57bb5;transform-origin:top;transition:transform .8s;z-index:4}
+.pocket{position:absolute;inset:0;background:linear-gradient(145deg,#ff9ac7,#f777b2);clip-path:polygon(0 0,50% 62%,100% 0,100% 100%,0 100%);border-radius:12px;z-index:3}
+.envelope .paper{position:absolute;left:8%;width:84%;height:92%;top:4%;background:#fffafc;border-radius:9px;transition:transform 1s;z-index:2}
+.scene.open .flap{transform:rotateX(180deg)}
+.scene.open .paper{transform:translateY(-110%)}
+.scene.open .pocket{opacity:0;transition:opacity .45s .7s}
+.scene.open{opacity:0;transform:scale(.92);transition:opacity .7s 1.15s,transform .7s 1.15s}
+button{border:0;border-radius:30px;padding:13px 25px;background:#d83c88;color:white;font:700 1rem 'Quicksand',sans-serif;box-shadow:0 6px 14px #d83c8844;cursor:pointer}
+.open-btn{position:absolute;bottom:0;transform:translateY(22px)}
+.letter{display:none;width:min(850px,92vw);margin:10px auto 42px;background:#fffafc;border-radius:24px;padding:clamp(25px,5vw,55px);box-shadow:0 14px 35px #9c226933;min-height:450px;animation:appear .7s ease both;color:#83445f;font-family:'Quicksand',sans-serif;font-size:clamp(1rem,2.2vw,1.15rem);line-height:1.95}
+.letter.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.letter h2{text-align:center;font-family:'Playfair Display',serif;color:#c12b7a;margin:0 0 28px;font-size:1.8rem}
+.letter p{min-height:1.5em;margin:0 0 16px;white-space:pre-wrap}
+.sign{text-align:right!important;font-style:italic;color:#b53b79;margin-top:30px!important}
+#replay{display:none;margin:0 auto 35px}
+@media(max-width:500px){.flap{border-left-width:42vw;border-right-width:42vw}.letter{border-radius:18px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<header><h1>Happy Birthday Cục dàng iu của chồnggg! 🎂</h1><p>Lá thư nhỏ dành cho bé iu cụa anhh 💗</p></header>
+<div class="scene" id="scene">
+  <div class="envelope" id="envelope" aria-label="Phong bì thư">
+    <div class="env-back"></div><div class="paper"></div><div class="flap"></div><div class="pocket"></div>
+  </div>
+  <button class="open-btn" id="openBtn">Mở thư ở đây nha vợ iuu💌</button>
+</div>
+<main class="letter" id="letter">
+  <h2>Gửi em iu cụa anhh 💗</h2>
+  <p data-text="Chúc mừng sinh nhật vợ iuuu của anh hahahaha :33 "></p>
+  <p data-text="Đôi lời gửi tới cục dàngg iuu huhi, anh làm cái này cho e để coi cục dàng có chê hăm hihi 🐧 a giỡn á, nói chứ a muốn viết lá thư này với 1 cương vị mới và 1 tình iu mới a dành cho vợ iuu ạaa , vợ iu đừng có chê nhe (chê là đụ má) và tất nhiên cái nì cũng phải chuẩn bị trước mấy ngày để xem nó có lỗi ngoài ý mún hay hong dù là hong phải lần đầu a làm để tặng cho vợ nhma ít ra trong khoảng thời gian a được iu em để anh làm cái nì hihi, a là a thươngg em nhìu nhắmm nhắm đáng lẽ a còn định viết thư tay cơ nhma do chữ a xấu quá 😔 sợ vợ đọc hong đuộc huhu nên là th thì mình làm tạm trên đâyy yeeeeeeee :333, 2 vợ chồng mìnhh mới quen nhau vọn vẻn 3 tháng thuii nên là thư sẽ hơi ngắn 1 xíuu sau này là nó bự chà bá lunn hihi , ngày hôm nay vô cùng đặc biệt của em iuu và cũng là ngày mà cả thế giới của a xuất hiệnn hihi nên là tất nhiên nó cũng đặc biệt với a 1 ngày mà cả đời a không bao giờ quênn 😋 (nhớ đến chếtttt).
+Đầu tiên a xin cảm mơn cục dàngg iu nhìu nhắmm 1 người từng bỏ a 4 lần 💀 nhma e vẫn luôn đưa tay chào đón anhh hihi iu em nhìuu nhìuu :33💗 , để mà nói thì mấy lần đó a cũng bùn lắm cục cưng mà a hay giấu á ghê k hihi, nhma ông trời vẫn có mắt và cả e cũng thương a cho a cơ hội để ở lạiii yeeeee dui quá trờiii, nên a rất mong 2 đứa mình sẽ còn yêuu nhau nhìuu thêm qua từng ngàyy, clm đúng là viết lá thư ở 1 cương vị khác nó khác biệt thật hihi :)(( , a hạnh phúc lắm á cục dàngg những lần được thấy em, được nghe giọng em, được e hun và ôm em anh dui lắmm, dị mà có bữa a làm e bùn làm e bơ vơ, cái loại a loại chó chứ ng gì 😔 xin lỗi vợ nhìuu nhe , đôi khi cái não a nó bị ngu nên chỉ có trái tim là biết mình yêu em thuii, nhma a sẽ khắc phục 😋😋😋
+bản thân a phải có trách nhiệm nhìu hơn với em nuãaa 🥺 
+anh yêu vợ nhìuu nhắmm nhắmm 
+thế nên là sau này mãi bên nhao bạn nhóeeee🌷🌷
+cho dù có chuyện gì đi nũa a vẫn sẽ lun đứng bên e, iu thương và bảo vệ em 🥺💗
+iu những lần e tóc e rối, môi e khô , mặt e mụn:))))  🐂🐂(xinh chết mẹ bày đặt chê)
+lần này a sẽ cược tất cả vào tình yêu a dành cho em để em hong phải thiệt thòi hihi😋 
+và và và được thấy mình là nhân vật chính của lá thư có thấy hay cảm nhận được gì hơmm :)))) hmm và tất nhiênn là con AI nó phải giúp a làm cái nì chứ sức anh thì thua òi k làm nổi :( vợ iuu thông cảm nhee💗
+lời cúi cùngg cho vợ 
+hôm nayyy ngày 3 tháng 12 năm 2026
+Anh xin chúc vợ iuu của anh sinh nhật thật là vui vẻ, hạnh phúc bên gia đình và người thânn ( phải có a mới chịuuuuu) ạaaaa đừng tự ti với bản thân nhiềuu quá em rất là xinh đẹpp cành vàng lá ngọc của tuiii 🥺💗💗💗 a mong rằng những ngày tháng sau đó đừng quá tàn nhẫn với vợ, mong rằng những ngày đó em sẽ được iu thươngg nhìu hơn từ gia đình bạn bè người thânn và từ anhh :33😋😋💗🌷
+cảm ơn em , cảm ơn em đã xuất hiện trong cuộc đời a và cảm ơn em vì tất cả lunn
+và anh mong rằng 2 chúng ta sẽ cùng nhau đón thật nhìuu cái năm mới và sinh nhật nhú thế nữâaaa ( quen k cu 😈😈)
+hihihi đến đây cũng hết òii 
+một ngày tốt lành của vợ iuuu Mtraiii 
+
+anh yêuu em nhìuu lắmmmm , mãi bênn nhau nha vợ iuuu 💗🌷🎉🎉
+Sinh nhật vui vẻeeeeee"></p>
+  <p class="sign" data-text="Anh iu thươngg thươngg em nhìuuu lắmm á ạ aaaa hahahah cục dàng iuu :3333,&#10;Chồng iu Minh Trãii (chó đao) 💌"></p>
+</main>
+<button id="replay">Đọc lại ở đây nè béeee 💗</button>
+<div id="music-control" style="display:none;text-align:center;margin:0 0 28px;">
+  <button id="musicToggle" type="button">🔊 Tắt nhạc ở đây nhóo</button>
+</div>
+<audio id="bgMusic" preload="auto" loop></audio>
+<script>
+const scene=document.getElementById('scene'), letter=document.getElementById('letter');
+const openBtn=document.getElementById('openBtn'), envelope=document.getElementById('envelope');
+const replay=document.getElementById('replay');
+const bgMusic=document.getElementById('bgMusic');
+const musicToggle=document.getElementById('musicToggle');
+const musicControl=document.getElementById('music-control');
+let opened=false;
+function typeLetter(){
+  const paragraphs=[...letter.querySelectorAll('p[data-text]')];
+  const segmenter=('Intl' in window && Intl.Segmenter)?new Intl.Segmenter('vi',{granularity:'grapheme'}):null;
+  let pi=0;
+  function typeParagraph(){
+    if(pi>=paragraphs.length){replay.style.display='block';return;}
+    const p=paragraphs[pi], text=p.getAttribute('data-text');
+    const chars=segmenter?[...segmenter.segment(text)].map(x=>x.segment):Array.from(text);
+    let i=0;
+    const tick=()=>{
+      if(i<chars.length){p.textContent+=chars[i++];setTimeout(tick,38);}
+      else {pi++;setTimeout(typeParagraph,350);}
+    };
+    tick();
+  }
+  typeParagraph();
+}
+// Embedded audio data is loaded as a local companion file.
+bgMusic.src = "Thang_Dien_Piano_Cover.mp3";
+bgMusic.volume = 0.35;
+musicToggle.addEventListener('click',()=>{
+  if(bgMusic.paused){bgMusic.play().then(()=>musicToggle.textContent='🔊 Tắt nhạc').catch(()=>{});}
+  else {bgMusic.pause();musicToggle.textContent='🔇 Bật nhạc';}
+});
+function openLetter(){
+ if(opened)return;opened=true;
+ scene.classList.add('open');openBtn.disabled=true;
+ bgMusic.play().then(()=>{musicControl.style.display='block';musicToggle.textContent='🔊 Tắt nhạc';}).catch(()=>{musicControl.style.display='block';musicToggle.textContent='🔇 Bật nhạc';});
+ setTimeout(()=>{
+   scene.style.display='none';
+   letter.classList.add('show');
+   // All text remains empty until the sheet is fully visible.
+   setTimeout(typeLetter,900);
+ },1900);
+}
+openBtn.addEventListener('click',openLetter);
+envelope.addEventListener('click',openLetter);
+replay.addEventListener('click',()=>location.reload());
+const heartContainer=document.getElementById('hearts');
+for(let i=0;i<18;i++){const h=document.createElement('span');h.className='heart';h.textContent=['💗','💕','♡','💖'][i%4];h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*9)+'s';h.style.animationDuration=(7+Math.random()*6)+'s';heartContainer.appendChild(h);}
+</script>
+</body>
+</html>
